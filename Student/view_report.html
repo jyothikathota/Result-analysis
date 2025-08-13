@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Reports</title>
+    <link rel="stylesheet" href="Styles/student.css">
+</head>
+<body>
+<center>
+
+    <h1>My Reports</h1>
+    <div class="student-card">
+        <div>
+            <h3>Pass / Fail</h3>
+            <table>
+            <tr><td>Pass: 16</td></tr>
+            <tr><td>Fail: 4</td></tr>
+            </table>
+        
+            <h3>Average Score</h3>
+            <p>74.9</p>
+        
+            <h3>Best Course</h3>
+            <p>Data Structures</p>
+        </div>
+
+        <form>
+            <label>Course</label>
+            <select>
+                <option>All</option>
+                <option>Data Structures</option>
+                <option>Algorithms</option>
+            </select>
+
+            <label>Academic Year</label>
+            <input type="text" placeholder="YYYY-YYYY">
+
+            <label>Semester</label>
+            <input type="number" min="1" max="8">
+
+            <button type="submit">Apply</button>
+        </form>
+    
+
+        <h2>Score Distribution</h2>
+        <table border="1">
+            <tr><td>A 85%</td><td>B 60%</td><td>C 30%</td><td>D 10%</td></tr>
+                    </table>
+    
+ 
+        <h2>Detailed Summary</h2>
+        <table>
+            <tr>
+                <th>Metric</th>
+                <th>Value</th>
+            </tr>
+            <tr>
+                <td>Total Students</td>
+                <td>20</td>
+            </tr>
+            <tr>
+                <td>Passed</td>
+                <td>16</td>
+            </tr>
+            <tr>
+                <td>Failed</td>
+                <td>4</td>
+            </tr>
+            <tr>
+                <td>Avg Score</td>
+                <td>74.9</td>
+            </tr>
+        </table>
+   </div>
+</center>
+</body>
+</html>

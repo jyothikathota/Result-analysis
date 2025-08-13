@@ -1,0 +1,82 @@
+body{
+    margin: 0;
+    padding: 30px;
+    background:linear-gradient(to right,#df2ae2,#d35bd5,#cd67d6);
+}
+
+.faculty-heading{
+    text-align: center;
+    align-items: center;
+    font-size: 45px;
+    color: #060210;
+}
+.faculty-img{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    align-items: center;
+    width: 150px;
+    height: 150px;
+    border: 3px,solid #7164e6;
+    border-radius: 12px;
+    box-shadow: 0px 12px 18px rgb(65, 151, 212);
+}
+.faculty-card{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap:10px;
+    max-width: 800px;
+    background-color: aliceblue;
+    border: 3px solid #34e7f4;
+    border-radius: 16px;
+    box-shadow: 0px 12px 18px rgb(0 ,0 ,0.15);
+    margin-left: auto;
+    margin-right: auto;
+    padding: 30px;
+    transition: transform 0.3s ease,box-shadow 0.3s ease;
+}
+.faculty-card:hover{
+    border: 2px solid #90ebf2;
+    background: radial-gradient(#dfdbde,#b2cbf7);
+    transform: scale(1.1);
+    overscroll-behavior-x: 0px 12px 32px rgb(0,0,1.5);
+}
+.list-style{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    padding: 0px;
+    
+}
+.list-style li{
+    background-color: #8fc2db;
+    color: rgb(185, 83, 232);
+    padding: 10px 12px 10px 40px;
+    box-shadow: 0px 12px 30px rgb(0,0,1.5));
+    position: relative;
+    border-radius: 16px;
+    transition: transform 0.3s ease,box-shadow 0.2s ease;
+}
+.list-style li::before{
+    content: '✓';
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    left:8px;
+    height: 20px;
+    width: 20px;
+    color: #210f24;
+    background-color: #5b94e4;
+    display: flex;
+    align-content: center;
+    justify-content: center;
+    font-size: 20px;
+
+}
+
+.list-style li:hover{
+    transform: scale(1.2);
+    box-shadow: #cee4ef;
+
+}

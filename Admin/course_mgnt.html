@@ -3,10 +3,74 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <h1>Course mangement</h1>
+    <title>Course Management</title>
+    <link rel="stylesheet" href="styles/course.css">
 </head>
 <body>
+    <center>
+        <div class="user-container">
+    <h1>Course Management</h1>
+    <div class="user-card">
+        <img src="/Public Media/-course-.png" class="user-img" height="100" width="100">
+    <h2>All Courses</h2>
+    <table>
+        <tr>
+            <td><b>Course ID</b></td>
+            <td><b>Code</b></td>
+            <td><b>Title</b></td>
+            <td><b>Credits</b></td>
+            <td><b>Department</b></td>
+            <td><b>Semester</b></td>
+            <td><b>Actions</b></td>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>24CS2101</td>
+            <td>Operating Systems</td>
+            <td>4</td>
+            <td>CSE</td>
+            <td>3</td>
+            <td><button type="Edit">Edit</button> <button type="Delete">delete</button></td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>24MT1002</td>
+            <td>Discrete Mathematics </td>
+            <td>4</td>
+            <td>CSE</td>
+            <td>1</td>
+            <td><button type="Edit">Edit</button> <button type="Delete">delete</button></td>
+        </tr>
+    </table>
+
     
+    <h2>Add / Edit Course</h2>
+    <form>
+        <label for="code">Code</label>
+        <input type="text" id="code" name="code" required><br><br>
+
+        <label for="title">Title</label>
+        <input type="text" id="title" name="title" required><br><br>
+
+        <label for="description">Description</label>
+        <textarea id="description" name="description" rows="3"></textarea><br><br>
+
+        <label for="credits">Credits</label>
+        <input type="number" id="credits" name="credits" required><br><br>
+
+        <label for="department">Department</label>
+        <input type="text" id="department" name="department" required><br><br>
+
+        <label for="semester">Semester</label>
+        <input type="number" id="semester" name="semester" required><br><br>
+
+        <label for="year">Year</label>
+        <input type="number" id="year" name="year"><br><br>
+
+        <button type="submit">Save Course</button>
+    </form>
+</div>
+</center>
+
 </body>
 </html>

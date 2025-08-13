@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Mapped Courses</title>
+    <link rel="stylesheet" href="styles/student.css">
+</head>
+<body>  
+    <center>
+     <h1>Student Mapped Courses</h1>
+     <div class="user-card">
+    <h2>Mapping List</h2>
+    <table>
+        <tr>
+            <th>MappingID</th>
+            <th>Student</th>
+            <th>Course</th>
+            <th>Batch</th>
+            <th>Academic Year</th>
+            <th>Semester</th>
+            <th>Status</th>
+            <th>Actions</th>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>Rohit</td>
+            <td>Data Structures</td>
+            <td>2023</td>
+            <td>2025-2026</td>
+            <td>1</td>
+            <td>Active</td>
+            <td>
+                <button>View</button>
+                <button>Edit</button>
+                <button>Delete</button>
+            </td>
+        </tr>
+    </table>
+
+    <h2>Add / Edit Student Mapping</h2>
+    <form>
+        <label for="student">Student</label>
+        <select id="student" name="student" required>
+            <option value="">Select Student</option>
+            <option>Anu</option>
+            <option>Priya</option>
+        </select>
+
+        <label for="course">Course*</label>
+        <select id="course" name="course" required>
+            <option value="">Select Course</option>
+            <option>Data Structures</option>
+            <option>Algorithms</option>
+        </select>
+
+        <label for="batch">Batch</label>
+        <input type="text" id="batch" name="batch" placeholder="e.g. 2023" required><br>
+
+        <label for="ay">Academic Year</label>
+        <input type="text" id="ay" name="ay" placeholder="YYYY-YYYY" required>
+
+        <label for="semester">Semester</label>
+        <input type="number" id="semester" name="semester" min="1" max="8" required>
+
+        <label for="status">Status</label>
+        <select id="status" name="status" required>
+            <option value="">Select Status</option>
+            <option>Active</option>
+            <option>Inactive</option>
+        </select><br><br>
+
+        <button type="submit">Save Mapping</button>
+    </form>
+</div>
+</center> 
+
+</body>
+</html>
